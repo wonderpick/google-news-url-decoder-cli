@@ -1,0 +1,26 @@
+{
+  "name": "google-news-url-decoder-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI & library to decode Google News CBMi/AU_yqL redirect URLs via 5-in-1 batchexecute + Bing News fallback",
+  "type": "module",
+  "bin": {
+    "gnews-decode": "./bin/cli.mjs"
+  },
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/decoder.test.mjs"
+  },
+  "keywords": [
+    "google-news",
+    "url-decoder",
+    "rss",
+    "cbmi",
+    "batchexecute",
+    "news-scraper",
+    "rag"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
