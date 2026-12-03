@@ -2,8 +2,9 @@
 
 Decode encrypted `https://news.google.com/rss/articles/CBMi...` (and `AU_yqL...`) redirect URLs into real publisher URLs in pure HTTP — no Playwright, no Puppeteer, no proxies.
 
-> **Prefer a zero-install browser tool?** Try our free live web decoder (zero login, instant CSV):
-> 👉 **https://wonderpick.github.io/apify-b2b-ecom-automation-kit/tools/google-news-url-decoder.html**
+> **Single URL = Free CLI / Web · 100–10,000+ Bulk Full-Text & Scheduled Runs = 1-Click Apify Cloud (`$5/mo` Free Credits · No Card):**
+> - 🚀 **1-Click Run on Apify Console (~3,300 full-text RAG articles free/mo):** https://apify-factory-rapidapi-gateway.apify-factory-rapidapi-gateway.workers.dev/go/gnews-run?src=cli
+> - 🌐 **Free Browser Decoder (Zero Login · Instant CSV):** https://wonderpick.github.io/apify-b2b-ecom-automation-kit/tools/google-news-url-decoder.html
 
 ## Quick Start (1-Line `npx`)
 
@@ -21,5 +22,6 @@ console.log(result.publisherUrl);
 
 ## Need 100–5,000+ Full-Text Articles + 512-Token RAG Chunks + Crisis Triggers?
 Run our hosted 128 MB pure-HTTP Actor on Apify (includes **$5/month free starter credits**, no credit card required — covers ~3,300 full-text articles):
-- **Apify Actor:** https://apify.com/maitreya_buddha/google-news-intel-rag-trigger-monitor
+- **Apify Actor (1-Click Run):** https://apify-factory-rapidapi-gateway.apify-factory-rapidapi-gateway.workers.dev/go/gnews-run?src=cli
+- **Apify Store Page:** https://apify-factory-rapidapi-gateway.apify-factory-rapidapi-gateway.workers.dev/go/gnews-store?src=cli
 - **Full Technical Guide:** https://wonderpick.github.io/apify-b2b-ecom-automation-kit/guides/decode-google-news-urls-2026.html
